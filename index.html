@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noran | Web Developer</title>
+
+  <style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f7f9fc;
+  color:#222;
+  line-height:1.6;
+}
+
+.container{
+  width:90%;
+  max-width:1100px;
+  margin:auto;
+}
+
+header{
+  background:#0f172a;
+  color:white;
+  padding:20px 0;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:bold;
+}
+
+.nav-links{
+  display:flex;
+  list-style:none;
+  gap:20px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#38bdf8;
+}
+
+.hero{
+  padding:80px 0;
+  text-align:center;
+  background:linear-gradient(135deg,#e0f2fe,#f8fafc);
+}
+
+.hero h1{
+  font-size:36px;
+  margin-bottom:20px;
+  color:#0f172a;
+}
+
+.hero p{
+  font-size:18px;
+  max-width:700px;
+  margin:auto;
+  margin-bottom:25px;
+  color:#334155;
+}
+
+.btn{
+  display:inline-block;
+  background:#0ea5e9;
+  color:white;
+  padding:12px 24px;
+  border-radius:8px;
+  text-decoration:none;
+  transition:.3s;
+}
+
+.btn:hover{
+  background:#0284c7;
+}
+
+section{
+  padding:70px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:30px;
+  margin-bottom:40px;
+  color:#0f172a;
+}
+
+.about p{
+  max-width:800px;
+  margin:auto;
+  text-align:center;
+  color:#475569;
+}
+
+.services-grid,
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card h3{
+  margin-bottom:10px;
+}
+
+.card p{
+  color:#64748b;
+}
+
+.project-image{
+  width:100%;
+  height:180px;
+  background:#dbeafe;
+  border-radius:10px;
+  margin-bottom:15px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+}
+
+.contact{
+  text-align:center;
+  background:#e2e8f0;
+}
+
+.contact p{
+  margin-bottom:15px;
+  font-size:18px;
+}
+
+footer{
+  background:#0f172a;
+  color:white;
+  text-align:center;
+  padding:20px 0;
+  font-size:14px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+  font-size:28px;
+}
+
+.hero p{
+  font-size:16px;
+}
+
+nav{
+  justify-content:center;
+}
+
+.nav-links{
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+}
+
+  </style>
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">Noran</div>
+
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+
+<section class="hero" id="home">
+
+<div class="container">
+
+<h1>Frontend Web Developer</h1>
+
+<p>
+I build clean, responsive, and modern websites using HTML, CSS, and JavaScript.
+Focused on writing organized code and creating a good user experience.
+</p>
+
+<a href="#contact" class="btn">Start Your Project</a>
+
+</div>
+
+</section>
+
+
+<section class="about" id="about">
+
+<div class="container">
+
+<h2 class="section-title">About Me</h2>
+
+<p>
+I am a web developer passionate about building modern and responsive user interfaces.
+Currently studying Full Stack Web Development using Python at ITI.
+I focus on writing clean code and creating simple, fast, and user-friendly websites.
+</p>
+
+</div>
+
+</section>
+
+
+<section class="services" id="services">
+
+<div class="container">
+
+<h2 class="section-title">Services</h2>
+
+<div class="services-grid">
+
+<div class="card">
+<h3>Landing Pages</h3>
+<p>Creating modern and responsive landing pages for products or services.</p>
+</div>
+
+<div class="card">
+<h3>Portfolio Websites</h3>
+<p>Building personal portfolio websites to showcase skills and projects.</p>
+</div>
+
+<div class="card">
+<h3>UI Improvements</h3>
+<p>Improving website layouts and user interface design.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="projects" id="projects">
+
+<div class="container">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects-grid">
+
+<div class="card">
+<div class="project-image">Project</div>
+<h3>Business Landing Page</h3>
+<p>A simple landing page for presenting a product or service.</p>
+</div>
+
+<div class="card">
+<div class="project-image">Project</div>
+<h3>Personal Portfolio</h3>
+<p>A portfolio website for showcasing developer projects.</p>
+</div>
+
+<div class="card">
+<div class="project-image">Project</div>
+<h3>Product Page</h3>
+<p>A clean product showcase page with responsive layout.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<h2 class="section-title">Contact</h2>
+
+<p>If you need a clean and responsive website, feel free to contact me.</p>
+
+<a href="mailto:yourmail@example.com" class="btn">Send Email</a>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<div class="container">
+
+<p>© 2026 Noran - All Rights Reserved</p>
+
+</div>
+
+</footer>
+
+
+</body>
+</html>
